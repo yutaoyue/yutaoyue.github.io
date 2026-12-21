@@ -1,6 +1,32 @@
 # Publications List - Organized by Year (Descending Order)
 # Based on di2_papers_20250926.txt file with complete venue descriptions
 
+2027:
+  - title: "CoSPlay: Cooperative Self-Play at Test-Time with Self-Generated Code and Unit Test"
+    authors: ["Zhangyi Hu", "Chenhui Liu", "Tian Huang", "Jindong Li", "Yang Yang", "Jiemin Wu", "Zining Zhong", "Menglin Yang", "Yutao Yue*"]
+    venue: "Proceedings of the International Conference on Learning Representations (ICLR 2027, top-tier conference in artificial intelligence, h5-index 362)"
+    selected: true
+
+  - title: "GeoShrink: Accelerating Diffusion Transformers with Two Lines of Code"
+    authors: ["Haosen Li", "Wenshuo Chen", "Shaofeng Liang", "Lei Wang", "Bowen Tian", "Yutao Yue*"]
+    venue: "Proceedings of the International Conference on Learning Representations (ICLR 2027, top-tier conference in artificial intelligence, h5-index 362)"
+    selected: true
+
+  - title: "From Cache to Belief: Online Probabilistic Memory for Long-Context Language Models"
+    authors: ["Jiemin Wu", "Shaofeng Liang", "Boyun Xu", "Bowen Tian", "Yang Yang", "Zining Zhong", "Xinyin Liu", "Peixian Liang", "Yuxuan Liu", "Yutao Yue"]
+    venue: "Proceedings of the International Conference on Learning Representations (ICLR 2027, top-tier conference in artificial intelligence, h5-index 362)"
+    selected: true
+
+  - title: "DeSPO: Decoupling Rollout Budget from Set-Valuation Horizon in Policy Optimization"
+    authors: ["Yang Yang", "Boyun Xu", "Zining Zhong", "Jindong Li", "Hao Fu", "Bowen Tian", "Jiemin Wu", "Menglin Yang", "Yutao Yue"]
+    venue: "Proceedings of the International Conference on Learning Representations (ICLR 2027, top-tier conference in artificial intelligence, h5-index 362)"
+    selected: true
+
+  - title: "Trajectory-Calibrated Merging of Embodied Policies"
+    authors: ["Wenshuo Chen", "Honglei Jin", "Le Yang", "Jianfei Song", "Shaofeng Liang", "Lei Wang", "Junze Zhu", "Kailong Wang", "Zhengxi Jin", "Haozhe Jia", "Honglin Chu", "Songning Lai", "Xiucheng Wang", "Yutao Yue"]
+    venue: "Proceedings of the International Conference on Learning Representations (ICLR 2027, top-tier conference in artificial intelligence, h5-index 362)"
+    selected: true
+
 2026:
   - title: "Diving-R1: Empowering Multimodal LLMs with Traceable Progressive Reasoning for Interpretable Diving Action Quality Assessment"
     authors: ["Kaishen Yuan", "Yuting Zhang", "Bohao Xing", "Wenshuo Chen", "Yang Yang", "Shaofeng Liang", "Zitong Yu", "Yutao Yue*"]
@@ -110,6 +136,11 @@
   - title: "Multimodal Deception in Explainable AI: Concept-Level Backdoor Attacks on Concept Bottleneck Models"
     authors: ["Songning Lai", "Jiayu Yang", "Yu Huang", "Lijie Hu", "Tianlang Xue", "Zhangyi Hu", "Jiaxu Li", "Haicheng Liao", "Yutao Yue*"]
     venue: "Transactions on Machine Learning Research (TMLR, new top journal of machine learning)"
+    selected: false
+
+  - title: "Enhance 3-D Visual Grounding Through LiDAR and Radar Point Clouds Fusion for Autonomous Driving"
+    authors: ["Runwei Guan", "Jianan Liu", "Ningwei Ouyang", "Shaofeng Liang", "Daizong Liu", "Xiaolou Sun", "Lianqing Zheng", "Ming Xu", "Tao Huang", "Yutao Yue*", "Guoqiang Mao", "Hui Xiong*"]
+    venue: "IEEE Transactions on Intelligent Transportation Systems (Q1), Vol. 27, No. 11, pp. 14592-14605"
     selected: false
 
   - title: "From High-SNR Radar Signal to ECG: A Transfer Learning Model With Cardio-Focusing Algorithm for Scenarios With Limited Data"

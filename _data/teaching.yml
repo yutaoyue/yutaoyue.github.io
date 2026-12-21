@@ -1,0 +1,31 @@
+# Courses shown in the Teaching card on the homepage.
+# featured: courses with their own page. others: one line each.
+featured:
+  - code: "AIAA 5050 / INTR 5050"
+    name: Machine Consciousness
+    name_zh: 机器意识
+    url: https://yutaoyue.github.io/aiaa5050/
+    image: /assets/images/courses/aiaa5050.jpg
+    text: "Postgraduate course. Can a machine be conscious, and if it were, how could we tell?"
+    terms:
+      - name: Fall 2026
+        url: https://yutaoyue.github.io/aiaa5050/fall2026/
+      - name: Spring 2026
+        url: https://yutaoyue.github.io/aiaa5050/spring2026/
+      - name: Fall 2024
+        url: https://yutaoyue.github.io/aiaa5050/fall2024/
+  - code: "UCUG 1002"
+    name: AI + Psychology
+    name_zh: 人工智能 + 心理学
+    url: https://yutaoyue.github.io/ucug1002/
+    image: /assets/images/courses/ucug1002.jpg
+    text: "A module of Artificial Intelligence General Education, for undergraduates of every major."
+    terms:
+      - name: Fall 2026
+        url: https://yutaoyue.github.io/ucug1002/
+
+others:
+  - Introduction to Artificial Intelligence (AIAA2205)
+  - Academic Orientation for AI Students (AIAA1010)
+  - General Physics I (UFUG1501)
+  - Career Development for Systems Hub Research Students (SYSH6780)
