@@ -13,17 +13,17 @@
     selected: true
 
   - title: "From Cache to Belief: Online Probabilistic Memory for Long-Context Language Models"
-    authors: ["Jiemin Wu", "Shaofeng Liang", "Boyun Xu", "Bowen Tian", "Yang Yang", "Zining Zhong", "Xinyin Liu", "Peixian Liang", "Yuxuan Liu", "Yutao Yue"]
+    authors: ["Jiemin Wu", "Shaofeng Liang", "Boyun Xu", "Bowen Tian", "Yang Yang", "Zining Zhong", "Xinyin Liu", "Peixian Liang", "Yuxuan Liu", "Yutao Yue*"]
     venue: "Proceedings of the International Conference on Learning Representations (ICLR 2027, top-tier conference in artificial intelligence, h5-index 362)"
     selected: true
 
   - title: "DeSPO: Decoupling Rollout Budget from Set-Valuation Horizon in Policy Optimization"
-    authors: ["Yang Yang", "Boyun Xu", "Zining Zhong", "Jindong Li", "Hao Fu", "Bowen Tian", "Jiemin Wu", "Menglin Yang", "Yutao Yue"]
+    authors: ["Yang Yang", "Boyun Xu", "Zining Zhong", "Jindong Li", "Hao Fu", "Bowen Tian", "Jiemin Wu", "Menglin Yang", "Yutao Yue*"]
     venue: "Proceedings of the International Conference on Learning Representations (ICLR 2027, top-tier conference in artificial intelligence, h5-index 362)"
     selected: true
 
   - title: "Trajectory-Calibrated Merging of Embodied Policies"
-    authors: ["Wenshuo Chen", "Honglei Jin", "Le Yang", "Jianfei Song", "Shaofeng Liang", "Lei Wang", "Junze Zhu", "Kailong Wang", "Zhengxi Jin", "Haozhe Jia", "Honglin Chu", "Songning Lai", "Xiucheng Wang", "Yutao Yue"]
+    authors: ["Wenshuo Chen", "Honglei Jin", "Le Yang", "Jianfei Song", "Shaofeng Liang", "Lei Wang", "Junze Zhu", "Kailong Wang", "Zhengxi Jin", "Haozhe Jia", "Honglin Chu", "Songning Lai", "Xiucheng Wang", "Yutao Yue*"]
     venue: "Proceedings of the International Conference on Learning Representations (ICLR 2027, top-tier conference in artificial intelligence, h5-index 362)"
     selected: true
 
