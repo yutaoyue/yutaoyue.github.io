@@ -1,6 +1,6 @@
-# Courses shown in the Teaching card on the homepage.
-# featured: courses with their own page. others: one line each.
-featured:
+# Courses in the Teaching card on the homepage, two per row, in this order.
+# Once a course has its own page, add "url" (and "terms" if it has several semesters).
+courses:
   - code: "AIAA 5050 / INTR 5050"
     name: Machine Consciousness
     name_zh: 机器意识
@@ -23,9 +23,19 @@ featured:
     terms:
       - name: Fall 2026
         url: https://yutaoyue.github.io/ucug1002/
-
-others:
-  - Introduction to Artificial Intelligence (AIAA2205)
-  - Academic Orientation for AI Students (AIAA1010)
-  - General Physics I (UFUG1501)
-  - Career Development for Systems Hub Research Students (SYSH6780)
+  - code: "UFUG 1501"
+    name: General Physics I
+    image: /assets/images/courses/ufug1501.jpg
+    text: "Undergraduate course."
+  - code: "AIAA 2205"
+    name: Introduction to Artificial Intelligence
+    image: /assets/images/courses/aiaa2205.jpg
+    text: "Undergraduate course."
+  - code: "AIAA 1010"
+    name: Academic Orientation for AI Students
+    image: /assets/images/courses/aiaa1010.jpg
+    text: "Undergraduate course."
+  - code: "SYSH 6780"
+    name: Career Development for Systems Hub Research Students
+    image: /assets/images/courses/sysh6780.jpg
+    text: "Postgraduate course."

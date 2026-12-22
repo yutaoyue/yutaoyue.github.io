@@ -3,11 +3,9 @@ secondary_name: ""
 navbar_name: "Yutao (Max) Yue"
 
 positions:
-- name: • Associate Professor, Hong Kong University of Science and Technology (Guangzhou)
-  logo: /assets/hkustgz.png  # Logo is optional
-- name: • Founder, Institute of Deep Perception Technology (JITRI)
-- name: • IEEE Senior Member, CCF Senior Member, CCF TC-AI Executive Committee Member
-
+- name: Associate Professor, Artificial Intelligence Thrust, The Hong Kong University of Science and Technology (Guangzhou)
+- name: Founder, Institute of Deep Perception Technology (JITRI)
+- name: IEEE Senior Member, CCF Senior Member, CCF TC-AI Executive Committee Member
 
 email: "yutaoyue@hkust-gz.edu.cn"
 # cv_link: link-to-your-cv-file
