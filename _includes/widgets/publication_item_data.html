@@ -7,8 +7,9 @@
         {% endfor %}
     </p>
     <p class="mt-0 mb-0 small text-muted"><i>{{ item.venue }}</i></p>
-    {% if item.arxiv or item.github or item.project %}
+    {% if item.paper or item.arxiv or item.github or item.project %}
     <p class="mt-1 mb-0 small">
+        {% if item.paper %}<a href="{{ item.paper }}" target="_blank" rel="noopener" class="no-break mr-3"><i class="fas fa-book-open"></i> Published version</a>{% endif %}
         {% if item.arxiv %}<a href="{{ item.arxiv }}" target="_blank" rel="noopener" class="no-break mr-3"><i class="fas fa-file-alt"></i> arXiv</a>{% endif %}
         {% if item.github %}<a href="{{ item.github }}" target="_blank" rel="noopener" class="no-break mr-3"><i class="fab fa-github"></i> GitHub</a>{% endif %}
         {% if item.project %}<a href="{{ item.project }}" target="_blank" rel="noopener" class="no-break mr-3"><i class="fas fa-globe"></i> Project page</a>{% endif %}
