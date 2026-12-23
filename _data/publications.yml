@@ -1,6 +1,13 @@
 # Publications List - Organized by Year (Descending Order)
 # Based on di2_papers_20250926.txt file with complete venue descriptions
 
+featured:
+  - title: "Arousal, Selfhood, and Stake: A Survey of Consciousness Research on Large Language Models and Agents"
+    authors: ["Bowen Duan", "Yutao Yue*"]
+    venue: "Preprints.org, 8 December 2026"
+    selected: true
+    preprint: https://www.preprints.org/manuscript/202612.0809
+
 2027:
   - title: "CoSPlay: Cooperative Self-Play at Test-Time with Self-Generated Code and Unit Test"
     authors: ["Zhangyi Hu", "Chenhui Liu", "Tian Huang", "Jindong Li", "Yang Yang", "Jiemin Wu", "Zining Zhong", "Menglin Yang", "Yutao Yue*"]
@@ -34,12 +41,6 @@
     project: https://velixjin.github.io/TCR-Merging/
 
 2026:
-  - title: "Arousal, Selfhood, and Stake: A Survey of Consciousness Research on Large Language Models and Agents"
-    authors: ["Bowen Duan", "Yutao Yue*"]
-    venue: "Preprints.org, 8 December 2026"
-    selected: true
-    preprint: https://www.preprints.org/manuscript/202612.0809
-
   - title: "Diving-R1: Empowering Multimodal LLMs with Traceable Progressive Reasoning for Interpretable Diving Action Quality Assessment"
     authors: ["Kaishen Yuan", "Yuting Zhang", "Bohao Xing", "Wenshuo Chen", "Yang Yang", "Shaofeng Liang", "Zitong Yu", "Yutao Yue*"]
     venue: "Proceedings of the Annual Conference on Neural Information Processing Systems (NeurIPS 2026, top-tier conference in artificial intelligence)"
