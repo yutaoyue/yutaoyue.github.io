@@ -2,6 +2,23 @@
 layout: default
 title : 
 navbar_title: Home
+books:
+  - title: 'AI “Psych”ology'
+    zh: 'AI“心”理学初探'
+    pdf: /ucug1002/ai-psychology.pdf
+    cover: /ucug1002/assets/ai-psychology-cover.png
+  - title: 'Mapping the Mind'
+    zh: '心智地图'
+    pdf: /ucug1002/mapping-the-mind.pdf
+    cover: /ucug1002/assets/mindmap-cover.jpg
+  - title: 'AI as Mirror'
+    zh: '以人工智能为镜'
+    pdf: /ucug1002/ai-as-mirror.pdf
+    cover: /ucug1002/assets/book-cover.jpg
+  - title: 'Probing Machine Consciousness'
+    zh: '叩问机器意识'
+    pdf: /aiaa5050/fall2026/probing-machine-consciousness.pdf
+    cover: /aiaa5050/assets/book-cover.jpg
 ---
 
 <div class="row">
@@ -21,6 +38,24 @@ navbar_title: Home
         {% endif %}
 
         {% include widgets/teaching_card.html %}
+
+        <section class="my-3 p-0 bg-white shadow-sm rounded-xl" id="books" style="scroll-margin-top: 5rem;" aria-labelledby="books-heading">
+            <h6 class="border-bottom border-gray p-3 mb-0" id="books-heading">
+                <i class="fas fa-book-open" aria-hidden="true"></i> Books
+                <span class="float-right small text-muted font-weight-normal">PDF · 中文 / English</span>
+            </h6>
+            <div class="row no-gutters px-2 pt-3 text-center">
+                {% for book in page.books %}
+                <div class="col-6 col-sm-3 px-1 mb-3">
+                    <a class="d-block small" href="{{ book.pdf | relative_url }}" target="_blank" rel="noopener" aria-label="{{ book.title }} · {{ book.zh }} (PDF)">
+                        <img src="{{ book.cover | relative_url }}" width="88" height="124" alt="" class="d-block mx-auto mb-2 shadow-sm" style="border-radius: 2px; border: 1px solid rgba(0,0,0,.08); object-fit: contain;">
+                        <span class="d-block font-weight-bold" style="line-height: 1.25;">{{ book.title }}</span>
+                        <span lang="zh" class="d-block text-muted mt-1">{{ book.zh }}</span>
+                    </a>
+                </div>
+                {% endfor %}
+            </div>
+        </section>
 
         {% if site.data.display.homepage.show_news %}
         {% assign count_news = site.news | size %}
